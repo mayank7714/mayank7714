@@ -16,7 +16,7 @@
 ## Featured Projects
 - [CSE103 Lab — LAB 3](https://github.com/YOUR-USERNAME/cse103-lab-LAB3)
   Git workflows and Markdown documentation
-- Digital Lock System — [add your repo link]
+- Digital Lock System — https://github.com/mayank7714/ECE-CAPSTONE-PROJECT
 
 ## Currently Working On
 - Semester 1 lab projects and building daily problem-solving habits
